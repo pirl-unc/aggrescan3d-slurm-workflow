@@ -1,0 +1,10 @@
+The runtime SIF is pulled from:
+
+docker://lcbio/a3d_server:latest
+
+The validated image contains:
+- Aggrescan3D 0.9.11
+- Python 2.7
+- CLI: /opt/conda/bin/aggrescan
+
+Record the generated SIF SHA-256 checksum because Docker Hub exposes only the mutable latest tag.

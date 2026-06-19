@@ -1,0 +1,45 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Generated container and deployment metadata
+/aggrescan3d.sif
+/aggrescan3d_image_metadata.json
+*.sif.tmp
+
+# Local validation artifacts
+/test_manifest.txt
+/test_results.tsv
+/test_slurm_results.tsv
+
+# Workflow outputs and locks
+*.aggrescan3d/
+*.aggrescan3d.lock
+.*.aggrescan3d.tmp.*
+*.aggrescan3d.backup.*
+
+# Slurm and local run logs
+/slurm_logs/
+/logs/
+aggrescan3d_*.out
+aggrescan3d_*.err
+slurm-*.out
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
